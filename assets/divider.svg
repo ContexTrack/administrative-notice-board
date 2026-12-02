@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 40" width="1200" height="40" role="img" aria-labelledby="title">
+  <title id="title">Decorative divider</title>
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0ea5e9" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#0ea5e9" stop-opacity=".55"/>
+      <stop offset="0.5" stop-color="#14b8a6" stop-opacity=".75"/>
+      <stop offset="0.8" stop-color="#0ea5e9" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .dash { stroke-dasharray: 3 7; animation: dv-dash 12s linear infinite; }
+      .pulse { transform-box: fill-box; transform-origin: center; animation: dv-pulse 4s ease-in-out infinite; }
+      @keyframes dv-dash { to { stroke-dashoffset: -200 } }
+      @keyframes dv-pulse { 0%,100% { opacity: .55; transform: scale(1) } 50% { opacity: 1; transform: scale(1.08) } }
+      @media (prefers-reduced-motion: reduce) { .dash, .pulse { animation: none !important; } }
+    </style>
+  </defs>
+  <line x1="40" y1="20" x2="560" y2="20" stroke="url(#line)" stroke-width="1.2" class="dash"/>
+  <line x1="640" y1="20" x2="1160" y2="20" stroke="url(#line)" stroke-width="1.2" class="dash"/>
+  <g class="pulse">
+    <path d="M600 10l6 10-6 10-6-10z" fill="#0ea5e9" opacity=".75"/>
+    <path d="M600 14l3 6-3 6-3-6z" fill="#14b8a6"/>
+  </g>
+</svg>

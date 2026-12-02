@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" width="1000" height="460" role="img" aria-labelledby="title desc">
+  <title id="title">Avertissement. Agenda prioritaire.</title>
+  <desc id="desc">Avertissement. Agenda prioritaire.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f8fb"/>
+      <stop offset="1" stop-color="#e4e9f1"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.75">
+      <stop offset="0" stop-color="#0284c7" stop-opacity="0.12"/>
+      <stop offset="0.55" stop-color="#0d9488" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#0d9488" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#0f172a" stroke-opacity=".035" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="12" y="12" width="976" height="436" rx="18"/>
+    </clipPath>
+    <style>
+.fade { animation: p-fade .7s ease-out both; }
+.line { animation: p-line .6s ease-out both; }
+.pop { transform-box: fill-box; transform-origin: center; animation: p-pop .55s cubic-bezier(.2,.9,.3,1.2) both; }
+.draw { stroke-dasharray: 900; animation: p-draw 1.1s ease-out both; }
+.stamp-in { transform-box: fill-box; transform-origin: center; animation: p-stamp .7s cubic-bezier(.2,.9,.3,1.2) both; }
+.seal-in { transform-box: fill-box; transform-origin: center; animation: p-seal .8s cubic-bezier(.2,.9,.3,1.2) both; }
+.pulse { transform-box: fill-box; transform-origin: center; animation: p-pulse 3.5s ease-out infinite; opacity: 0; }
+.warning-pulse { transform-box: fill-box; transform-origin: center; animation: p-warning 2.4s ease-in-out infinite; }
+.pixel-fly { transform-box: fill-box; transform-origin: center; animation: p-fly 1.4s cubic-bezier(.2,.8,.2,1) .3s both; }
+.trail { opacity: .35; animation: p-trail 1.2s ease-out both; }
+.email-glow { animation: p-email 3s ease-in-out infinite; }
+.caret { animation: p-caret 1s steps(2, start) infinite; }
+.aurora { opacity: .35; animation: p-aurora 3.2s ease-in-out infinite; }
+.aurora-soft { opacity: .18; animation: p-aurora-soft 3.2s ease-in-out infinite; }
+.scan { animation: p-scan 8s linear infinite; opacity: 0; }
+.glow { opacity: .06; animation: p-glow 4.5s ease-in-out infinite; }
+@keyframes p-fade { from { opacity: 0 } to { opacity: 1 } }
+@keyframes p-line { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: translateY(0) } }
+@keyframes p-pop { from { opacity: 0; transform: scale(.9) } to { opacity: 1; transform: scale(1) } }
+@keyframes p-draw { from { stroke-dashoffset: 900 } to { stroke-dashoffset: 0 } }
+@keyframes p-stamp { from { opacity: 0; transform: scale(1.4) rotate(-10deg) } to { opacity: 1; transform: scale(1) rotate(0) } }
+@keyframes p-seal { from { opacity: 0; transform: scale(1.35) rotate(-10deg) } to { opacity: 1; transform: scale(1) rotate(0) } }
+@keyframes p-pulse { 0% { opacity: 0; transform: scale(.95) } 20% { opacity: .25 } 100% { opacity: 0; transform: scale(1.12) } }
+@keyframes p-warning { 0%, 100% { transform: scale(1); opacity: 1 } 50% { transform: scale(1.05); opacity: .82 } }
+@keyframes p-fly { from { opacity: 0; transform: translate(-120px, 8px) rotate(-6deg) } to { opacity: 1; transform: translate(0, 0) rotate(0) } }
+@keyframes p-trail { from { opacity: 0 } to { opacity: .35 } }
+@keyframes p-email { 0%, 100% { fill-opacity: 1 } 50% { fill-opacity: .72 } }
+@keyframes p-caret { 0%, 49% { opacity: 1 } 50%, 100% { opacity: 0 } }
+@keyframes p-aurora { 0%, 100% { opacity: .18; transform: translateY(0) } 50% { opacity: .65; transform: translateY(-3px) } }
+@keyframes p-aurora-soft { 0%, 100% { opacity: .08; transform: translateY(0) } 50% { opacity: .35; transform: translateY(-2px) } }
+@keyframes p-scan { 0% { transform: translateX(-260px); opacity: 0 } 10% { opacity: .8 } 45% { opacity: .8 } 60% { opacity: 0 } 100% { transform: translateX(1200px); opacity: 0 } }
+@keyframes p-glow { 0%, 100% { opacity: .04 } 50% { opacity: .10 } }
+@media (prefers-reduced-motion: reduce) {
+  .fade, .line, .pop, .draw, .stamp-in, .seal-in, .pulse, .warning-pulse, .pixel-fly, .trail, .email-glow, .caret, .aurora, .aurora-soft, .scan, .glow { animation: none !important; }
+  .pulse, .scan { opacity: 0 !important; }
+}
+</style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="12" y="12" width="976" height="436" rx="18" fill="url(#bg)"/>
+    <rect x="12" y="12" width="976" height="436" fill="url(#grid)"/>
+    <rect x="12" y="12" width="976" height="436" fill="url(#glow)"/>
+    <g fill="none" stroke="#0284c7" stroke-opacity=".055" stroke-width="1">
+      <circle cx="50" cy="440" r="120"/>
+      <circle cx="50" cy="440" r="150"/>
+      <circle cx="50" cy="440" r="180"/>
+      <circle cx="50" cy="440" r="210"/>
+    </g>
+  </g>
+
+  <rect x="12" y="12" width="976" height="436" rx="18" fill="none" stroke="#0f172a" stroke-opacity=".10" stroke-width="1"/>
+  <rect x="26" y="26" width="948" height="408" rx="12" fill="none" stroke="#0f172a" stroke-opacity=".07" stroke-width="1"/>
+
+  <g fill="none" stroke="#0284c7" stroke-opacity=".55" stroke-width="1.5" stroke-linecap="round">
+    <path class="draw" d="M40 58V40h18"/>
+    <path class="draw" d="M960 58V40h-18"/>
+    <path class="draw" d="M40 402v18h18"/>
+    <path class="draw" d="M960 402v18h-18"/>
+  </g>
+
+  <g class="fade">
+    <text x="64" y="58" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="3" fill="#0284c7">AVERTISSEMENT</text>
+    <text x="936" y="58" text-anchor="end" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#475569">RÉF. CTX-ANB-2026-001</text>
+    <line x1="64" y1="84" x2="936" y2="84" stroke="#0f172a" stroke-opacity=".35" stroke-width="1"/>
+  </g>
+
+  
+  <g transform="translate(64,96)">
+    <g class="warning-pulse" fill="none" stroke="#b91c1c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 2L23 22H1Z" fill="#b91c1c" fill-opacity=".08"/>
+      <path d="M12 9v6"/>
+      <circle cx="12" cy="19" r="1.2" fill="#b91c1c" stroke="none"/>
+    </g>
+  </g>
+  <circle class="pulse" cx="76" cy="108" r="20" fill="none" stroke="#b91c1c" stroke-width="1.2"/>
+
+  <g class="slide" style="animation-delay:.20s">
+    <rect x="48" y="130" width="904" height="260" rx="14" fill="#e2e7ef" stroke="#b91c1c" stroke-opacity=".45" stroke-width="1.5"/>
+    <text x="76" y="166" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="30" font-weight="700" fill="#0f172a">AGENDA</text>
+    <text x="76" y="190" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10" letter-spacing="2.5" fill="#b91c1c">PRIORITAIRE</text>
+
+    <g class="fade" style="animation-delay:.45s">
+      <rect x="76" y="210" width="80" height="64" rx="8" fill="#f6f8fb" stroke="#b91c1c" stroke-opacity=".35"/>
+      <line x1="76" y1="226" x2="156" y2="226" stroke="#b91c1c" stroke-opacity=".25"/>
+      <rect x="92" y="204" width="4" height="10" rx="2" fill="#b91c1c"/>
+      <rect x="136" y="204" width="4" height="10" rx="2" fill="#b91c1c"/>
+      <g fill="#b91c1c" opacity=".18">
+        <rect x="88" y="236" width="6" height="6"/><rect x="100" y="236" width="6" height="6"/><rect x="112" y="236" width="6" height="6"/><rect x="124" y="236" width="6" height="6"/><rect x="136" y="236" width="6" height="6"/>
+        <rect x="88" y="248" width="6" height="6"/><rect x="100" y="248" width="6" height="6"/><rect x="112" y="248" width="6" height="6"/><rect x="124" y="248" width="6" height="6"/><rect x="136" y="248" width="6" height="6"/>
+        <rect x="88" y="260" width="6" height="6"/><rect x="100" y="260" width="6" height="6"/><rect x="112" y="260" width="6" height="6"/><rect x="124" y="260" width="6" height="6"/>
+      </g>
+      <rect x="124" y="248" width="6" height="6" fill="#b91c1c" opacity="1"/>
+    </g>
+
+    <g transform="rotate(-6 151 320)">
+      <g class="stamp-in" style="animation-delay:.90s">
+        <rect x="76" y="300" width="150" height="40" rx="6" fill="#eef2f7" fill-opacity=".55" stroke="#b91c1c" stroke-width="2"/>
+        <rect x="82" y="306" width="138" height="28" rx="3" fill="none" stroke="#b91c1c" stroke-width="1" stroke-dasharray="3 3"/>
+        <text x="151" y="326" text-anchor="middle" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#b91c1c">PRIORITAIRE</text>
+      </g>
+    </g>
+
+    <text class="line" style="animation-delay:.50s" x="270" y="200" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" fill="#0f172a">L'agenda actuel est prioritaire.</text>
+    <text class="line" style="animation-delay:.60s" x="270" y="242" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" fill="#0f172a">Aucun traitement externe sauf exception.</text>
+  </g>
+
+  <text class="fade" style="animation-delay:1.20s" x="500" y="420" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18" fill="#475569">Les exceptions sont rares et évaluées au cas par cas.</text>
+
+</svg>
